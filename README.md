@@ -1,0 +1,2 @@
+# 3187076e-a0f1-4d64-b896-26cc8c787075-hero-1
+Hero section variant 1 for 3187076e-a0f1-4d64-b896-26cc8c787075
